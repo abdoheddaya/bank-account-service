@@ -1,3 +1,40 @@
+# bank-account-service
+
+Service de comptes bancaires exposant des API REST et GraphQL.
+
+Dépôt : [abdoheddaya/bank-account-service](https://github.com/abdoheddaya/bank-account-service).
+
+Cette version adapte un projet existant avec autorisation. L'historique Git conserve les contributions d'origine ; les nouveaux commits ne revendiquent que leurs propres modifications.
+
+## Prérequis et exécution
+
+- JDK 21 recommandé ; les versions Java déclarées dans chaque pom.xml restent inchangées.
+- Maven Wrapper fourni dans chaque service (pas besoin de Maven global).
+- Docker Compose pour les dépendances lorsque le dépôt fournit un fichier compose.
+
+La configuration locale utilise H2. Lancer Spring Boot, puis consulter les endpoints décrits ci-dessous.
+
+Exécuter chaque service dans un terminal distinct, depuis son propre dossier :
+
+```sh
+# .
+# Depuis la racine
+# Windows : .\mvnw.cmd test
+./mvnw test
+./mvnw spring-boot:run
+# Après arrêt du service, revenir à la racine avant de choisir un autre service.
+```
+
+## Droits et limites
+
+Aucune licence de projet n'est fournie dans le dépôt source inspecté. Cette adaptation est publiée sur la base de l'autorisation de reprise, modification et publication déclarée par le responsable de ce dépôt. Elle n'ajoute aucune licence ni autorisation générale de réutilisation. Les avis de tiers restent applicables.
+
+Les captures historiques ont été retirées de cette version pour ne pas republier de données personnelles ni de secrets de démonstration. Elles restent présentes dans l'historique conservé ; tout identifiant réel qui y aurait figuré doit être révoqué ou renouvelé.
+
+Les identifiants et mots de passe de démonstration ne conviennent pas à la production. Le changement des espaces de noms Java peut rendre incompatibles d'anciens événements Axon sérialisés : utiliser un environnement de démonstration neuf ou prévoir une migration explicite, sans effacer les données existantes.
+
+## Documentation technique conservée
+
 # Bank Accounts Microservice (Spring Boot)
 
 A microservice for managing bank accounts and customers, built with **Spring Boot**. It exposes the same business layer through three APIs: a classic **REST** web service (documented with **Swagger**), **Spring Data REST** (with projections), and **GraphQL**.
@@ -40,7 +77,7 @@ This project follows the approach shown in these videos:
 
 ## Project Architecture
 
-![img_11.png](img_11.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 
 Useful URLs (default port `8081`):
@@ -61,70 +98,68 @@ Created a Spring Boot project with the following dependencies: **Web, Spring Dat
 ### 2. JPA entities
 
 Created the JPA entity `BankAccount` (account), then the `Customer` entity linked to accounts.
-![img_12.png](img_12.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 ### 3. Repository layer and DAO tests
 
 Created the `BankAccountRepository` and `CustomerRepository` interface based on Spring Data JPA and tested the DAO layer.
-![img_13.png](img_13.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 ### 4. RESTful web service
 
 Created the REST controller that manages accounts (list, find by id, create, update, delete) and tested it.
 
-![Web REST controller](img_1.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 ### 5. Swagger documentation
 
 Generated and tested the Swagger documentation of the REST API.
 
-![Swagger UI](img_2.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 ### 6. Spring Data REST and projections
 
 Exposed a RESTful API with Spring Data REST, using projections to control which fields are returned.
-![img_14.png](img_14.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 ### 7. DTOs and mappers
 
 Created the DTOs and the mappers to convert between entities and DTOs, so entities are never exposed directly by the API.
-![img_15.png](img_15.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 ### 8. Service layer
 
 Created the business service layer of the microservice, used by both the REST and GraphQL controllers.
-![img_16.png](img_16.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 ### 9. Exception handling
 
 Added a global exception handler to return clear error responses.
-![img_17.png](img_17.png)
-![Exception handler](img_6.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 ### 10. GraphQL web service
 
 Integrated GraphQL into the microservice: schema definition, queries, and mutations.
 
-![GraphQL integration](img_3.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 
 **Accounts list**
-![img_4.png](img_4.png) 
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 **Mutation**
 
-![GraphQL mutation](img_7.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 **find Account by id**
-![img_5.png](img_5.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 
 **delete Account**
-![img_8.png](img_8.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 **Customers**
-![img_9.png](img_9.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
 **Customers manipulation with GraphQL**
 
-![GraphQL customers manipulation](img_10.png)
+*Capture historique omise : elle peut contenir des identifiants, des données personnelles ou des espaces de noms obsolètes. Voir le code et les exemples textuels.*
 
-## Author
-
-- IDOUAKSIM Halima II-BDCC-3
+## Contexte pédagogique
 - **Academic year:** _2026/2027_
